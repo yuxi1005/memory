@@ -1,0 +1,33 @@
+{
+  "data_path": "data\\raw\\locomo\\locomo10.json",
+  "num_samples": 1,
+  "num_cases": 201,
+  "skipped_cases": 3,
+  "config": {
+    "top_events": 3,
+    "top_memories": 5,
+    "metric_k": 5
+  },
+  "memory_config": {
+    "include_turns": true,
+    "include_event_summary": false,
+    "include_session_summary": false,
+    "include_observations": false
+  },
+  "global": {
+    "hit@5": 0.2885572139303483,
+    "recall@5": 0.2657545605306799,
+    "mrr": 0.19651741293532338,
+    "avg_pre_topk_candidate_memory_count": 568.0,
+    "avg_final_returned_memory_count": 5.0
+  },
+  "two_stage": {
+    "hit@5": 0.38308457711442784,
+    "recall@5": 0.3511608623548922,
+    "mrr": 0.24635157545605307,
+    "avg_pre_topk_candidate_event_count": 30.0,
+    "avg_pre_topk_candidate_memory_count": 64.61194029850746,
+    "avg_final_returned_event_count": 3.0,
+    "avg_final_returned_memory_count": 5.0
+  }
+}
